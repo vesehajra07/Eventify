@@ -94,10 +94,6 @@ nav ul a:hover {
     transform: translateY(-2px);
 }
 
-
-
-
-
 .hero {
     min-height: 580px;
     padding: 110px 20px;
@@ -541,16 +537,6 @@ footer p {
     margin-top: 5px;
 }
 
-.view-all {
-    color: #c084fc;
-    font-weight: 600;
-    white-space: nowrap;
-    transition: color 0.3s;
-}
-
-.view-all:hover {
-    color: white;
-}
 
 .event-list {
     scrollbar-width: none;
