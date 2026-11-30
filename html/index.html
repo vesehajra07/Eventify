@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventify | Discover Events</title>
+    <link rel="stylesheet" href="../css/index.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">EVENTIFY</a>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Explore Events</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html">Log In</a>
+                <a href="signup.html" class="signup">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+
+            <p class="hero-subtitle">YOUR EXPERIENCE STARTS HERE</p>
+
+            <h1>Discover Events.<br> Create Memories.</h1>
+
+            <p class="hero-description">
+                Find concerts, festivals, sports events and unique
+                experiences happening across Kosovo.
+            </p>
+
+            <a href="events.html" class="main-button">Explore Events</a>
+
+        </section>
+
+       
+        <section class="search-section">
+
+            <h2>Find Your Next Event</h2>
+
+            <form action="events.html" method="get">
+
+    <div>
+        <label for="event-search">Search</label>
+        <input type="search"
+            id="event-search"
+            name="search"
+            placeholder="Search events...">
+    </div>
+
+    <div>
+        <label for="category">Category</label>
+        <select id="category" name="category">
+            <option value="">All Categories</option>
+            <option value="music">Music</option>
+            <option value="sports">Sports</option>
+            <option value="technology">Technology</option>
+            <option value="arts">Arts</option>
+        </select>
+    </div>
+
+    <div>
+        <label for="location">Location</label>
+        <select id="location" name="location">
+            <option value="">All Locations</option>
+            <option value="prishtina">Prishtina</option>
+            <option value="prizren">Prizren</option>
+            <option value="peja">Peja</option>
+            <option value="gjakova">Gjakova</option>
+            <option value="ferizaj">Ferizaj</option>
+        </select>
+    </div>
+
+    <button type="submit">Search Events</button>
+
+</form>
+
+        </section>
+
+       
+        
+
+<section class="featured-events">
+
+    <div class="section-heading">
+        <div>
+            <h2>Upcoming Events</h2>
+            <p>Discover what's happening across Kosovo.</p>
+        </div>
+
+        <a href="events.html" class="view-all">View All Events →</a>
+    </div>
+
+    <div class="event-list">
+
+        <article class="event-card">
+            <img src="../images/prishtinajazz.jpg" alt="Jazz concert">
+            <div class="event-info">
+                <p class="event-category">MUSIC</p>
+                <h3>Prishtina Jazz Catz</h3>
+                <p class="event-date">1 December 2026 · 20:00</p>
+                <p class="event-location">Defy Them, Prishtina</p>
+                <div class="event-bottom">
+                    <p class="event-price">From €7</p>
+                    <a href="event-details.html">View Details</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card">
+            <img src="../images/sipandpaint.jpg" alt="Art and painting event">
+            <div class="event-info">
+                <p class="event-category">ARTS</p>
+                <h3>Sip & Paint - Winter Vibes</h3>
+                <p class="event-date">1 December 2026 · 19:00</p>
+                <p class="event-location">Lavjerr's Culture Cafe, Prishtina</p>
+                <div class="event-bottom">
+                    <p class="event-price">€25</p>
+                    <a href="event-details.html">View Details</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card">
+            <img src="../images/thenutcracker.jpg" alt="Royal ballet performance">
+            <div class="event-info">
+                <p class="event-category">ARTS & CULTURE</p>
+                <h3>The Nutcracker</h3>
+                <p class="event-date">1 December 2026 · 20:15</p>
+                <p class="event-location">CineStar, Prishtina Mall</p>
+                <div class="event-bottom">
+                    <p class="event-price">Check tickets</p>
+                    <a href="event-details.html">View Details</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card">
+            <img src="../images/basketboll1.jpg" alt="Basketball game">
+            <div class="event-info">
+                <p class="event-category">SPORTS</p>
+                <h3>KB Bora vs KB Bashkimi</h3>
+                <p class="event-date">5 December 2026</p>
+                <p class="event-location">Prishtinë, Kosovo</p>
+                <div class="event-bottom">
+                    <p class="event-price">Details soon</p>
+                    <a href="event-details.html">View Details</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card">
+            <img src="../images/basketboll2.jpg" alt="Basketball championship">
+            <div class="event-info">
+                <p class="event-category">SPORTS</p>
+                <h3>KB Peja vs KB Ylli</h3>
+                <p class="event-date">5 December 2026</p>
+                <p class="event-location">Pejë, Kosovo</p>
+                <div class="event-bottom">
+                    <p class="event-price">Details soon</p>
+                    <a href="event-details.html">View Details</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card">
+            <img src="../images/aisummit.jpg" alt="Technology conference">
+            <div class="event-info">
+                <p class="event-category">TECHNOLOGY</p>
+                <h3>GrowthBridge AI Summit</h3>
+                <p class="event-date">21 April 2027</p>
+                <p class="event-location">Prishtina, Kosovo</p>
+                <div class="event-bottom">
+                    <p class="event-price">Details soon</p>
+                    <a href="event-details.html">View Details</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card">
+            <img src="../images/outdoorfestival.jpg" alt="Outdoor festival">
+            <div class="event-info">
+                <p class="event-category">FESTIVAL</p>
+                <h3>Peja Outdoor Festival</h3>
+                <p class="event-date">9 June 2027</p>
+                <p class="event-location">Pejë, Kosovo</p>
+                <div class="event-bottom">
+                    <p class="event-price">Details soon</p>
+                    <a href="event-details.html">View Details</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="event-card">
+            <img src="../images/dokufest.jpg" alt="Film festival">
+            <div class="event-info">
+                <p class="event-category">ARTS & FILM</p>
+                <h3>DokuFest 2027</h3>
+                <p class="event-date">6-14 August 2027</p>
+                <p class="event-location">Prizren, Kosovo</p>
+                <div class="event-bottom">
+                    <p class="event-price">Details soon</p>
+                    <a href="event-details.html">View Details</a>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+        <section class="categories">
+
+            <h2>Explore Categories</h2>
+
+            <p>Find events that match your interests.</p>
+
+            <div class="category-list">
+
+                <article>
+                    <h3>Music</h3>
+                    <p>Concerts and music festivals.</p>
+                </article>
+
+                <article>
+                    <h3>Sports</h3>
+                    <p>Matches and sports competitions.</p>
+                </article>
+
+                <article>
+                    <h3>Technology</h3>
+                    <p>Conferences and tech events.</p>
+                </article>
+
+                <article>
+                    <h3>Arts</h3>
+                    <p>Theatre, exhibitions and culture.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        
+        <section class="why-choose">
+
+            <h2>Why Choose Eventify?</h2>
+
+            <div class="benefit-list">
+
+                <article>
+                    <h3>Easy Booking</h3>
+                    <p>Find and book tickets in just a few steps.</p>
+                </article>
+
+                <article>
+                    <h3>Discover Local Events</h3>
+                    <p>Explore exciting experiences across Kosovo.</p>
+                </article>
+
+                <article>
+                    <h3>Quick Confirmation</h3>
+                    <p>Get your booking confirmation easily.</p>
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <h3>EVENTIFY</h3>
+
+        <p>Discover Events. Create Memories.</p>
+
+        <p>&copy; 2026 Eventify. All rights reserved.</p>
+
+    </footer>
+
+</body>
+
+    </html>
