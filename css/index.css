@@ -20,8 +20,6 @@ button, input, select {
     font: inherit;
 }
 
-
-
 header {
     background-color: rgba(13, 13, 32, 0.95);
     border-bottom: 1px solid #25253a;
@@ -35,7 +33,6 @@ nav {
     max-width: 1250px;
     margin: auto;
     padding: 18px 35px;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -97,21 +94,17 @@ nav ul a:hover {
 .hero {
     min-height: 580px;
     padding: 110px 20px;
-
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-
     text-align: center;
-
     background:
         linear-gradient(
             rgba(8, 8, 22, 0.55),
             rgba(8, 8, 22, 0.85)
         ),
         url("../images/mainbackground.jpg");
-
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -156,20 +149,15 @@ nav ul a:hover {
     box-shadow: 0 8px 30px rgba(147, 51, 234, 0.45);
 }
 
-
-
 .search-section {
     max-width: 1150px;
     margin: -45px auto 80px;
     padding: 35px;
-
     position: relative;
     z-index: 2;
-
     background-color: #151529;
     border: 1px solid #39304f;
     border-radius: 16px;
-
     box-shadow: 0 15px 45px rgba(0, 0, 0, 0.3);
 }
 
@@ -179,13 +167,14 @@ nav ul a:hover {
 }
 
 .search-section form {
-    display: grid;
-    grid-template-columns: 2fr 1fr 1fr auto;
+    display: flex;
+    flex-wrap: wrap;
     gap: 18px;
-    align-items: end;
+    align-items: flex-end;
 }
 
 .search-section form div {
+    flex: 1 1 180px;
     display: flex;
     flex-direction: column;
     gap: 9px;
@@ -202,12 +191,10 @@ nav ul a:hover {
     width: 100%;
     height: 50px;
     padding: 0 14px;
-
     background-color: #22223a;
     color: white;
     border: 1px solid #393950;
     border-radius: 8px;
-
     outline: none;
     transition: border-color 0.3s;
 }
@@ -220,12 +207,10 @@ nav ul a:hover {
 .search-section button {
     height: 50px;
     padding: 0 24px;
-
     background-color: #9333ea;
     color: white;
     border: none;
     border-radius: 8px;
-
     font-weight: 600;
     cursor: pointer;
     transition: 0.3s;
@@ -235,7 +220,6 @@ nav ul a:hover {
     background-color: #a855f7;
     transform: translateY(-2px);
 }
-
 
 .featured-events {
     max-width: 1250px;
@@ -258,20 +242,21 @@ nav ul a:hover {
 .event-list {
     display: flex;
     gap: 25px;
-
     overflow-x: auto;
     overflow-y: hidden;
-
     padding: 10px 3px 25px;
-
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.event-list::-webkit-scrollbar {
+    display: none;
 }
 
 .event-card {
     flex: 0 0 340px;
     scroll-snap-align: start;
-
     background-color: #151529;
     border: 1px solid #303047;
     border-radius: 15px;
@@ -314,7 +299,8 @@ nav ul a:hover {
     margin-bottom: 15px;
 }
 
-.event-date,.event-location {
+.event-date,
+.event-location {
     color: #aaa6bb;
     font-size: 14px;
     margin-bottom: 7px;
@@ -348,7 +334,6 @@ nav ul a:hover {
     background-color: #a855f7;
 }
 
-
 .categories {
     max-width: 1250px;
     margin: auto;
@@ -367,24 +352,23 @@ nav ul a:hover {
 }
 
 .category-list {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    display: flex;
+    flex-wrap: wrap;
     gap: 22px;
 }
 
 .category-list article {
+    flex: 1 1 220px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     min-height: 140px;
     padding: 25px 18px;
-
     background-color: #151529;
     border: 1px solid #303047;
     border-radius: 14px;
     text-align: center;
-
     transition: 0.3s ease;
 }
 
@@ -406,19 +390,21 @@ nav ul a:hover {
 }
 
 .why-choose {
+    max-width: 1250px;
+    margin: auto;
     text-align: center;
-    padding-top: 70px;
-    padding-bottom: 80px;
+    padding: 70px 30px 80px;
 }
 
 .benefit-list {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
+    flex-wrap: wrap;
     gap: 20px;
     margin-top: 30px;
 }
 
 .benefit-list article {
+    flex: 1 1 240px;
     padding: 25px 20px;
     background-color: #151529;
     border: 1px solid #303047;
@@ -435,6 +421,37 @@ nav ul a:hover {
     font-size: 14px;
 }
 
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.section-heading > div > p {
+    color: #aaa6bb;
+    margin-top: 5px;
+}
+
+.slider-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.slider-buttons button {
+    width: 44px;
+    height: 44px;
+    background: transparent;
+    color: white;
+    border: 1px solid #a855f7;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.slider-buttons button:hover {
+    background: #9333ea;
+}
 
 footer {
     background-color: #0d0d20;
@@ -455,27 +472,14 @@ footer p {
     margin-top: 5px;
 }
 
-
-
 @media (max-width: 900px) {
-
     nav {
         flex-wrap: wrap;
         gap: 15px;
     }
-
-    .search-section form {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .category-list {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
 }
 
 @media (max-width: 600px) {
-
     nav {
         flex-direction: column;
     }
@@ -500,16 +504,6 @@ footer p {
         padding: 20px;
     }
 
-    .search-section form {
-        grid-template-columns: 1fr;
-    }
-
-
-    .category-list,
-    .benefit-list {
-        grid-template-columns: 1fr;
-    }
-
     .featured-events,
     .categories,
     .why-choose {
@@ -517,31 +511,8 @@ footer p {
     }
 
     .section-heading {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-     }
-
-}
-
-.section-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 20px;
-    margin-bottom: 25px;
-}
-
-.section-heading > div > p {
-    color: #aaa6bb;
-    margin-top: 5px;
-}
-
-
-.event-list {
-    scrollbar-width: none;
-}
-
-.event-list::-webkit-scrollbar {
-    display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
 }
