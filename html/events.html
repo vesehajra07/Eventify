@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Events | Eventify</title>
+    <link rel="stylesheet" href="../css/events.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">EVENTIFY</a>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html" class="active">Explore Events</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+
+            <div class="nav-buttons">
+                <a href="login.html">Log In</a>
+                <a href="signup.html" class="signup">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="events-heading">
+            <p class="page-label">DISCOVER • EXPERIENCE • ENJOY</p>
+            <h1>What's Happening in Kosovo?</h1>
+            <p>Explore concerts, sports, festivals and experiences worth remembering.</p>
+        </section>
+
+        <section class="category-explorer">
+            <div class="category-heading">
+                <div>
+                    <p class="page-label">EXPLORE BY INTEREST</p>
+                    <h2>Find Your Vibe</h2>
+                </div>
+                <p>There's something for everyone.</p>
+            </div>
+
+            <div class="category-grid">
+                <a href="#all-events" class="category-card music" data-filter="music">
+                    <img src="../images/music.jpg" alt="Music events">
+                    <div class="category-overlay">
+                        <h3>Music</h3>
+                        <p>Concerts, festivals & live shows</p>
+                        <span class="category-link">EXPLORE EVENTS →</span>
+                    </div>
+                </a>
+
+                <a href="#all-events" class="category-card sports" data-filter="sports">
+                    <img src="../images/sports.jpg" alt="Sports events">
+                    <div class="category-overlay">
+                        <h3>Sports</h3>
+                        <p>Games, matches & competitions</p>
+                        <span class="category-link">EXPLORE EVENTS →</span>
+                    </div>
+                </a>
+
+                <a href="#all-events" class="category-card technology" data-filter="technology">
+                    <img src="../images/technology.jpg" alt="Technology events">
+                    <div class="category-overlay">
+                        <h3>Technology</h3>
+                        <p>Innovation, AI & conferences</p>
+                        <span class="category-link">EXPLORE EVENTS →</span>
+                    </div>
+                </a>
+
+                <a href="#all-events" class="category-card arts" data-filter="arts">
+                    <img src="../images/arts.jpg" alt="Arts and culture events">
+                    <div class="category-overlay">
+                        <h3>Arts & Culture</h3>
+                        <p>Film, creativity & exhibitions</p>
+                        <span class="category-link">EXPLORE EVENTS →</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="featured-event">
+            <div class="featured-image">
+                <img src="../images/dokufest.jpg" alt="DokuFest Festival">
+            </div>
+
+            <div class="featured-info">
+                <span class="featured-label">FEATURED EVENT</span>
+                <p class="event-category">ARTS & CULTURE</p>
+                <h2>DokuFest 2027</h2>
+                <p>
+                    Experience one of the most exciting documentary and
+                    short film festivals in the region, bringing cinema
+                    and culture to the city of Prizren.
+                </p>
+
+                <div class="featured-details">
+                    <p>August 6-14, 2027</p>
+                    <p>Prizren, Kosovo</p>
+                </div>
+
+                <a href="event-details.html?event=DokuFest%202027" class="details-button">Explore Event</a>
+            </div>
+        </section>
+
+        <section class="all-events" id="all-events">
+            <div class="section-heading">
+                <div>
+                    <p class="page-label">FIND YOUR NEXT EXPERIENCE</p>
+                    <h2>All Upcoming Events</h2>
+                </div>
+                <p>Discover what's coming next.</p>
+            </div>
+
+            <button class="all-events-btn" id="show-all-events">All Events</button>
+
+            <div class="events-search">
+                <input type="text" id="event-search" placeholder="Search events by name...">
+                <button type="button" id="search-button">Search</button>
+            </div>
+
+            <div class="events-list">
+                <p id="no-events" style="display: none;">No events found. Try another search.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>EVENTIFY</h3>
+        <p>Discover Events. Create Memories.</p>
+        <p>&copy; 2026 Eventify. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/events.js"></script>
+</body>
+
+</html>
