@@ -1,3 +1,4 @@
+
 const signupForm = document.getElementById("signupForm");
 
 signupForm.addEventListener("submit", function(event) {
@@ -25,11 +26,10 @@ signupForm.addEventListener("submit", function(event) {
         return;
     }
 
+    localStorage.setItem("loggedIn", "true");
     window.location.href = "index.html";
-
 });
- localStorage.setItem("loggedIn", "true");  
-    window.location.href = "index.html";
+
 document.querySelectorAll(".toggle-password").forEach(button => {
     button.addEventListener("click", () => {
         const input = document.getElementById(button.dataset.target);
@@ -39,5 +39,3 @@ document.querySelectorAll(".toggle-password").forEach(button => {
         button.textContent = hidden ? "Hide" : "Show";
     });
 });
-
-
