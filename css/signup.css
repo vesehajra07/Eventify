@@ -170,3 +170,69 @@ form h1 {
 .success-message button:hover {
     opacity: 0.85;
 }
+/* Menyja */
+body {
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: stretch;
+    padding: 0;
+}
+
+.wrapper {
+    margin: 80px auto;
+}
+
+header {
+    background: #0d0d20;
+    border-bottom: 1px solid #25253a;
+}
+
+nav {
+    max-width: 1250px;
+    margin: auto;
+    padding: 18px 35px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px;
+    list-style: none;
+}
+
+.logo {
+    color: #a855f7;
+    font-size: 27px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.nav-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-buttons .signup {
+    background: #9333ea;
+    padding: 11px 23px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+.toggle-password {
+    margin-top: 8px;
+    background: none;
+    border: none;
+    color: #c084fc;
+    cursor: pointer;
+}

@@ -28,3 +28,16 @@ signupForm.addEventListener("submit", function(event) {
     window.location.href = "index.html";
 
 });
+ localStorage.setItem("loggedIn", "true");  
+    window.location.href = "index.html";
+document.querySelectorAll(".toggle-password").forEach(button => {
+    button.addEventListener("click", () => {
+        const input = document.getElementById(button.dataset.target);
+        const hidden = input.type === "password";
+
+        input.type = hidden ? "text" : "password";
+        button.textContent = hidden ? "Hide" : "Show";
+    });
+});
+
+

@@ -7,6 +7,21 @@
     <link rel="stylesheet" href="../css/signup.css">
 </head>
 <body>
+    <header>
+    <nav>
+        <a href="index.html" class="logo">EVENTIFY</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="events.html">Explore Events</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+        <div class="nav-buttons">
+            <a href="login.html">Log In</a>
+            <a href="signup.html" class="signup">Sign Up</a>
+        </div>
+    </nav>
+</header>
+
 
     <div class="wrapper">
         <form id="signupForm">
@@ -23,6 +38,8 @@
                 <label for="username">Username</label>
                 <input type="text" id="username" name="username"
                 placeholder="Choose a username" required>
+                <button type="button" class="toggle-password" data-target="password">Show</button>
+<button type="button" class="toggle-password" data-target="confirm-password">Show</button>
             </div>
 
             <div class="input-box">
