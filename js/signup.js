@@ -1,4 +1,3 @@
-
 const signupForm = document.getElementById("signupForm");
 
 signupForm.addEventListener("submit", function(event) {
@@ -9,12 +8,6 @@ signupForm.addEventListener("submit", function(event) {
     const email = document.getElementById("email").value.trim();
     const password = document.getElementById("password").value;
     const confirmPassword = document.getElementById("confirm-password").value;
-    const gender = document.getElementById("gender").value;
-
-    if (!fullname || !username || !email || !password || !confirmPassword || !gender) {
-        alert("Please fill in all fields!");
-        return;
-    }
 
     if (password.length < 8) {
         alert("Password must contain at least 8 characters!");
@@ -26,7 +19,17 @@ signupForm.addEventListener("submit", function(event) {
         return;
     }
 
+    const users = JSON.parse(localStorage.getItem("users") || "[]");
+
+    if (users.some(user => user.username === username)) {
+        alert("This username is already taken!");
+        return;
+    }
+
+    users.push({ fullname, username, email, password });
+    localStorage.setItem("users", JSON.stringify(users));
     localStorage.setItem("loggedIn", "true");
+    localStorage.setItem("currentUser", username);
     window.location.href = "index.html";
 });
 
