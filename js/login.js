@@ -8,7 +8,6 @@ document.querySelectorAll(".toggle-password").forEach(button => {
     });
 });
 
-// Remember Me dhe kalimi te Home
 const form = document.querySelector("form");
 const username = form.querySelector('input[type="text"]');
 const remember = form.querySelector('input[type="checkbox"]');
@@ -23,6 +22,18 @@ if (savedUsername) {
 form.addEventListener("submit", event => {
     event.preventDefault();
 
+    const password = document.getElementById("password").value;
+const users = JSON.parse(localStorage.getItem("users") || "[]");
+
+const found = users.some(user =>
+    user.username === username.value && user.password === password
+);
+
+if (!found) {
+    alert("Incorrect username or password.");
+    return;
+}
+
     if (remember.checked) {
         localStorage.setItem("username", username.value);
     } else {
@@ -30,5 +41,6 @@ form.addEventListener("submit", event => {
     }
     
     localStorage.setItem("loggedIn", "true");
+    localStorage.setItem("currentUser", username.value);
     window.location.href = "index.html";
 });
