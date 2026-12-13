@@ -11,12 +11,17 @@ const events = [
     ["2026-12-18", "2026-12-18", "Red Bull SoundClash", "music", "Salla 1 Tetori, Prishtina", "music.jpg"],
     ["2026-12-25", "2026-12-25", "Melinda Ademi Live Concert", "music", "Salla 1 Tetori, Prishtina", "music.jpg"],
     ["2026-12-26", "2026-12-26", "BUTA Live - Dimer '26", "music", "AMC Hall, Prishtina", "music.jpg"],
+    ["2026-12-31", "2026-12-31", "New Year's Eve in Pristina", "music", "Sheshi Nënë Tereza, Prishtina", "festival.jpg"],
+    ["2026-12-31", "2026-12-31", "New Year's Eve in Prizren", "music", "Prizren", "festival.jpg"],
     ["2027-01-10", "2027-01-10", "The Biggest Problem in the World", "arts", "Menza Ramiz Sadiku, Prishtina", "arts.jpg"],
     ["2027-02-03", "2027-02-03", "Royal Opera: Götterdämmerung (cinema)", "arts", "CineStar, Prishtina", "show.jpg"],
+    ["2027-02-17", "2027-02-17", "Independence Day Celebration", "arts", "Prishtina", "festival.jpg"],
     ["2027-02-23", "2027-02-23", "Royal Opera: Così fan tutte (cinema)", "arts", "CineStar, Prishtina", "show.jpg"],
     ["2027-03-23", "2027-03-23", "Royal Ballet: Alice's Adventures in Wonderland (cinema)", "arts", "CineStar, Prishtina", "show.jpg"],
     ["2027-04-21", "2027-04-21", "GrowthBridge AI Summit", "technology", "Prishtina", "aisummit.jpg"],
     ["2027-06-09", "2027-06-09", "Peja Outdoor Festival", "music", "Peja", "outdoorfestival.jpg"],
+    ["2027-07-15", "2027-07-18", "NGOM Fest Prizren 2027", "music", "Prizren", "festival.jpg"],
+    ["2027-07-30", "2027-08-02", "Sunny Hill Festival 2027", "music", "Prishtina", "festival.jpg"],
     ["2027-08-06", "2027-08-14", "DokuFest 2027", "arts", "Prizren", "dokufest.jpg"]
 ];
 

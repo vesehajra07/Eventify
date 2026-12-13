@@ -300,6 +300,7 @@ nav ul a.active {
     max-width: 1190px;
     margin: auto;
     padding: 0 0 85px;
+    scroll-margin-top: 90 px;
 }
 
 .section-heading {
