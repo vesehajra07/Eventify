@@ -1,0 +1,57 @@
+@import url("index.css");
+
+.booking {
+    max-width: 500px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.demo-note {
+    margin-top: 15px;
+    color: #c084fc;
+}
+
+.booking form,
+.booking fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.booking form {
+    margin-top: 20px;
+}
+
+.booking form[hidden] {
+    display: none;
+}
+
+.booking input {
+    width: 100%;
+    padding: 12px;
+    background: #22223a;
+    color: white;
+    border: 1px solid #393950;
+    border-radius: 8px;
+}
+
+.booking input[readonly] {
+    color: #aaa6bb;
+}
+
+.booking fieldset {
+    padding: 15px;
+    border: 1px solid #393950;
+    border-radius: 8px;
+}
+
+.booking button {
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+#booking-message {
+    margin-top: 20px;
+    font-size: 18px;
+}

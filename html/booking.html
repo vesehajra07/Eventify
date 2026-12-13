@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Tickets | Eventify</title>
+    <link rel="stylesheet" href="../css/booking.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="index.html" class="logo">EVENTIFY</a>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="events.html">Explore Events</a></li>
+                <li><a href="about.html">About Us</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <a href="login.html">Log In</a>
+                <a href="signup.html" class="signup">Sign Up</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="booking">
+            <h1>Book Tickets</h1>
+            <h2 id="booking-title">Event not found</h2>
+            <p id="booking-info"></p>
+            <p class="demo-note">Demo payment: no money is taken and no real ticket is issued.</p>
+
+            <form id="booking-form">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" required>
+
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+
+                <label for="quantity">Number of Tickets</label>
+                <input type="number" id="quantity" min="1" max="10" value="1" required>
+
+                <fieldset>
+                    <legend>Payment (test card)</legend>
+
+                    <label for="card">Card Number</label>
+                    <input type="text" id="card" value="4242 4242 4242 4242" readonly>
+
+                    <label for="expiry">Expiry Date</label>
+                    <input type="text" id="expiry" value="12/30" readonly>
+
+                    <label for="cvc">CVC</label>
+                    <input type="text" id="cvc" value="123" readonly>
+                </fieldset>
+
+                <button type="submit" class="main-button">Pay (Demo)</button>
+            </form>
+
+            <p id="booking-message" role="status"></p>
+        </section>
+    </main>
+
+    <footer>
+        <h3>EVENTIFY</h3>
+        <p>Discover Events. Create Memories.</p>
+        <p>&copy; 2026 Eventify. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/data.js"></script>
+    <script src="../js/booking.js"></script>
+</body>
+</html>
