@@ -1,0 +1,109 @@
+@import url("index.css");
+
+.contact-hero {
+    text-align: center;
+    padding: 70px 20px 30px;
+}
+
+.contact-hero p {
+    color: #aaa6bb;
+    margin-top: 10px;
+}
+
+.contact-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px 70px;
+}
+
+.contact-form-box {
+    flex: 2 1 400px;
+    padding: 25px;
+    background-color: #151529;
+    border: 1px solid #303047;
+    border-radius: 12px;
+}
+
+.contact-info {
+    flex: 1 1 250px;
+    align-self: flex-start;
+    padding: 25px;
+    background-color: #151529;
+    border: 1px solid #303047;
+    border-radius: 12px;
+}
+
+.contact-info h2 {
+    color: #c084fc;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    color: #aaa6bb;
+    margin-top: 8px;
+}
+
+#contactForm {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-box {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input-box label {
+    font-size: 14px;
+    color: #c084fc;
+}
+
+.input-box input,
+.input-box select,
+.input-box textarea {
+    width: 100%;
+    padding: 12px;
+    background: #22223a;
+    color: white;
+    border: 1px solid #393950;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.input-box textarea {
+    resize: vertical;
+}
+
+.input-box input.invalid,
+.input-box select.invalid,
+.input-box textarea.invalid {
+    border-color: #f87171;
+}
+
+.error {
+    color: #f87171;
+    font-size: 13px;
+    min-height: 16px;
+}
+
+#contactForm button {
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.success {
+    color: #4ade80;
+    font-size: 16px;
+}
+
+@media (max-width: 700px) {
+    .contact-content {
+        flex-direction: column;
+    }
+}
